@@ -185,7 +185,7 @@ If you use this code in your research, please cite:
 
 For questions or issues, please contact:
 - Chathika Gunaratne - [email]
-- Contributors: Heidi Hanson, Sajal Dash, John Gounley, Shelaine Curd
+- Contributors: Heidi Hanson, Sajal Dash, Mayanka Chandrashekar John Gounley, Shelaine Curd
 
 ## Acknowledgments
 

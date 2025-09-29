@@ -136,8 +136,8 @@ if __name__ == "__main__":
         verbose=verbose,
     )
 
-    #model_types = {"ResNet152": TunableResNet152, "ViT_B_16": TunableViT , "ViT_LRP_Base": TunableViTLRPBase, "ViT_LRP_Large": TunableViTLRPLarge}
-    model_types =  {"ViT_LRP_Base": TunableViTLRPBase} #, "ViT_LRP_Large": TunableViTLRPLarge}
+    model_types = {"ResNet152": TunableResNet152, "ViT_B_16": TunableViT , "ViT_LRP_Base": TunableViTLRPBase, "ViT_LRP_Large": TunableViTLRPLarge}
+    #model_types =  {"ViT_LRP_Base": TunableViTLRPBase} #, "ViT_LRP_Large": TunableViTLRPLarge}
     for model_type in model_types:
         for tissue_type in dataloaders:
             variables = [
