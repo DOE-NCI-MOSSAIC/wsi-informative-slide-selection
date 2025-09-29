@@ -1,6 +1,6 @@
 # WSI Thumbnail Classification
 
-Chathika Gunaratne, Heidi Hanson, Sajal Dash, John Gounley, Shelaine Curd
+Chathika Gunaratne, Heidi Hanson, Sajal Dash, Mayanka Chandrashekar John Gounley, Shelaine Curd
 
 A deep learning framework for classifying histopathology slide thumbnail images using ResNet152 and Vision Transformer (ViT) models. This project focuses on automated assessment of tissue slide quality and informativeness for diagnostic purposes.
 
