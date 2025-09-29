@@ -1,0 +1,33 @@
+model_name,tissue_type,variable,accuracy,precision,recall,f1
+ResNet152,seer_data_export_BoneandSoftTissue,Slide Quality Satisfactory,0.984375,0.984621062992126,0.984375,0.980530753968254
+ResNet152,seer_data_export_BoneandSoftTissue,Tumor Present,0.875,0.888671875,0.875,0.8686977816191299
+ResNet152,seer_data_export_BoneandSoftTissue,Informativeness__YN,0.859375,0.8776041666666666,0.859375,0.8517045454545454
+ResNet152,seer_data_export_BoneandSoftTissue,Relative Informativeness,0.7421875,0.6204861111111111,0.7421875,0.6674262152777778
+ResNet152,seer_data_export_BoneandSoftTissue,Absolute Informativeness,0.671875,0.632393899204244,0.671875,0.610141270280236
+ResNet152,seer_data_export_BoneandSoftTissue,Absolute Informativeness Scheme 1,0.9296875,0.9297411151960785,0.9296875,0.9296573691460055
+ResNet152,seer_data_export_BoneandSoftTissue,Absolute Informativeness Scheme 2,0.9140625,0.9271918402777778,0.9140625,0.91377357265114
+ResNet152,seer_data_export_BoneandSoftTissue,Absolute Informativeness Scheme 3,0.7578125,0.7646484375,0.7578125,0.7345566438037665
+ResNet152,seer_data_export_Hemato,Slide Quality Satisfactory,0.953125,0.9553395669291338,0.953125,0.9361139112903226
+ResNet152,seer_data_export_Hemato,Tumor Present,0.8828125,0.8979660560344828,0.8828125,0.8643267015242821
+ResNet152,seer_data_export_Hemato,Informativeness__YN,0.875,0.8930180180180181,0.875,0.8598543689320388
+ResNet152,seer_data_export_Hemato,Relative Informativeness,0.609375,0.6188322368421053,0.609375,0.582408740707921
+ResNet152,seer_data_export_Hemato,Absolute Informativeness,0.484375,0.50796875,0.484375,0.4409036711607822
+ResNet152,seer_data_export_Hemato,Absolute Informativeness Scheme 1,0.796875,0.7977634803921568,0.796875,0.7971244780152298
+ResNet152,seer_data_export_Hemato,Absolute Informativeness Scheme 2,0.859375,0.8625830314009661,0.859375,0.8548412531539109
+ResNet152,seer_data_export_Hemato,Absolute Informativeness Scheme 3,0.859375,0.8705357142857143,0.859375,0.8413461538461539
+ResNet152,seer_data_export_Neuro,Slide Quality Satisfactory,1.0,1.0,1.0,1.0
+ResNet152,seer_data_export_Neuro,Tumor Present,0.85625,0.8788955479452056,0.85625,0.8299812304103797
+ResNet152,seer_data_export_Neuro,Informativeness__YN,0.86875,0.8797767857142856,0.86875,0.8523938242743035
+ResNet152,seer_data_export_Neuro,Relative Informativeness,0.6875,0.724711277173913,0.6875,0.622221824686941
+ResNet152,seer_data_export_Neuro,Absolute Informativeness,0.5625,0.5581992085420551,0.5625,0.5495091093117408
+ResNet152,seer_data_export_Neuro,Absolute Informativeness Scheme 1,0.5875,0.5548333333333334,0.5875,0.4828623813632443
+ResNet152,seer_data_export_Neuro,Absolute Informativeness Scheme 2,0.7875,0.815427927927928,0.7875,0.7396645021645021
+ResNet152,seer_data_export_Neuro,Absolute Informativeness Scheme 3,0.7625,0.7405254777070065,0.7625,0.6760919835560123
+ResNet152,seer_data_export_Solid Tumor,Slide Quality Satisfactory,0.9375,0.87890625,0.9375,0.907258064516129
+ResNet152,seer_data_export_Solid Tumor,Tumor Present,0.796875,0.8189956963001028,0.796875,0.7674191468042468
+ResNet152,seer_data_export_Solid Tumor,Informativeness__YN,0.875,0.8840954467306306,0.875,0.8680930492728246
+ResNet152,seer_data_export_Solid Tumor,Relative Informativeness,0.709375,0.6224941037735848,0.709375,0.5946050381478558
+ResNet152,seer_data_export_Solid Tumor,Absolute Informativeness,0.63125,0.6954640706182257,0.63125,0.6013023860142425
+ResNet152,seer_data_export_Solid Tumor,Absolute Informativeness Scheme 1,0.90625,0.9111335755586811,0.90625,0.9064260287904865
+ResNet152,seer_data_export_Solid Tumor,Absolute Informativeness Scheme 2,0.871875,0.8827473655664033,0.871875,0.8657843560933449
+ResNet152,seer_data_export_Solid Tumor,Absolute Informativeness Scheme 3,0.840625,0.8635965883916704,0.840625,0.8264152187841557

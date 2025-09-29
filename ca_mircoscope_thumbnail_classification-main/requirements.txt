@@ -1,0 +1,25 @@
+# Deep Learning Framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Data Processing and Analysis
+numpy>=1.21.0
+pandas>=1.3.0
+scikit-learn>=1.0.0
+
+# Image Processing
+Pillow>=8.3.0
+
+# Visualization
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Development and Utilities
+pathlib2>=2.3.0  # For older Python versions compatibility
+
+# Optional: Jupyter Notebook support (if running notebooks)
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Optional: Progress bars
+tqdm>=4.62.0

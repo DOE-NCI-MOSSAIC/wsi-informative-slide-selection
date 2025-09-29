@@ -1,0 +1,33 @@
+Cancer_cite_spec, classification_scheme, validation_accuracy
+Hemato, Absolute Informativeness Scheme 3, 86.66666412353516
+Solid Tumor, Relative Informativeness, 69.84615325927734
+Solid Tumor, Absolute Informativeness Scheme 1, 59.38461685180664
+Neuro, Absolute Informativeness Scheme 1, 65.85365295410156
+Solid Tumor, Informativeness__YN, 68.30769348144531
+Neuro, Absolute Informativeness, 37.19512176513672
+BoneandSoftTissue, Absolute Informativeness, 66.89189147949219
+BoneandSoftTissue, Tumor Present, 85.8108139038086
+Hemato, Absolute Informativeness, 42.96296310424805
+BoneandSoftTissue, Absolute Informativeness Scheme 1, 87.16216278076172
+Hemato, Absolute Informativeness Scheme 2, 82.22222137451172
+Hemato, Slide Quality Satisfactory, 94.81481170654297
+Solid Tumor, Slide Quality Satisfactory, 94.15384674072266
+BoneandSoftTissue, Relative Informativeness, 72.97297668457031
+Solid Tumor, Absolute Informativeness Scheme 2, 68.30769348144531
+Hemato, Informativeness__YN, 84.44444274902344
+Solid Tumor, Tumor Present, 71.38461303710938
+BoneandSoftTissue, Absolute Informativeness Scheme 3, 79.0540542602539
+Hemato, Tumor Present, 90.37036895751953
+Hemato, Relative Informativeness, 53.33333206176758
+Neuro, Absolute Informativeness Scheme 2, 78.04877471923828
+Neuro, Tumor Present, 79.2682876586914
+Solid Tumor, Absolute Informativeness Scheme 3, 67.69230651855469
+BoneandSoftTissue, Absolute Informativeness Scheme 2, 86.48648834228516
+Hemato, Absolute Informativeness Scheme 1, 74.0740737915039
+Neuro, Slide Quality Satisfactory, 98.17073059082031
+Neuro, Absolute Informativeness Scheme 3, 82.31707000732422
+Solid Tumor, Absolute Informativeness, 26.769229888916016
+Neuro, Informativeness__YN, 82.92682647705078
+BoneandSoftTissue, Informativeness__YN, 82.43243408203125
+BoneandSoftTissue, Slide Quality Satisfactory, 96.62162017822266
+Neuro, Relative Informativeness, 59.75609588623047
